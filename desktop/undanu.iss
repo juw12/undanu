@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{44227B67-01DC-5017-B3C9-19A0DEB444DE}
 AppName=Undanu
 AppVersion={#AppVersion}
 AppVerName=Undanu {#AppVersion}
